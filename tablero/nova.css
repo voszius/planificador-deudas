@@ -1,0 +1,67 @@
+/* ===== Nova: universo financiero, mapa de calor y detalles ===== */
+.nv { --nv-a: #22d3ee; --nv-b: #a78bfa; --nv-c: #fb7185; }
+.nv ::selection { background: rgba(34, 211, 238, .35); color: #fff; }
+.nv * { scrollbar-width: thin; scrollbar-color: rgba(140, 180, 255, .28) transparent; }
+
+/* inclinación 3D de las cifras principales */
+.nv .fz-tiles { perspective: 900px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .nv .fz-tile { rotate: var(--ax, 1) var(--ay, 0) 0 var(--ang, 0deg); transition: rotate .18s ease-out, translate .3s, scale .3s, border-color .3s, box-shadow .3s; will-change: rotate; }
+  .nv .fz-tile:hover { translate: 0 -5px; scale: 1.025; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 26px 50px -20px rgba(0, 0, 0, .85), 0 0 46px -14px var(--nv-a); }
+}
+
+/* navegación: sección activa */
+.nv .fz-nav a.on { background: linear-gradient(135deg, rgba(34, 211, 238, .26), rgba(167, 139, 250, .26)); color: #fff; box-shadow: inset 0 0 0 1px rgba(34, 211, 238, .45), 0 0 22px -6px var(--nv-a); }
+
+/* ===== Universo financiero ===== */
+.nv-uni { overflow: visible; }
+.nv-orbit { position: relative; min-height: 360px; min-width: 0; }
+.nv-orbit [hidden], .nv-heat [hidden] { display: none !important; }
+.nv-stage { position: relative; border-radius: 18px; overflow: hidden; cursor: grab; touch-action: pan-y; -webkit-user-select: none; user-select: none;
+  background:
+    radial-gradient(55% 60% at 50% 55%, rgba(94, 234, 212, .12), transparent 70%),
+    radial-gradient(45% 55% at 82% 18%, rgba(167, 139, 250, .16), transparent 70%),
+    radial-gradient(40% 50% at 12% 88%, rgba(251, 113, 133, .10), transparent 70%),
+    #03060e;
+  border: 1px solid rgba(140, 180, 255, .12); box-shadow: inset 0 0 90px rgba(0, 0, 0, .7), 0 30px 60px -30px rgba(0, 0, 0, .9); }
+.nv-stage:active { cursor: grabbing; }
+.nv-stage::after { content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit; background: radial-gradient(120% 90% at 50% 50%, transparent 55%, rgba(0, 0, 0, .55)); }
+.nv-stage canvas { display: block; width: 100%; }
+.nv-hint { position: absolute; left: 0; right: 0; bottom: 12px; z-index: 2; text-align: center; font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: rgba(200, 215, 255, .55); pointer-events: none; transition: opacity .6s; }
+.nv-hint.off { opacity: 0; }
+.nv-empty { display: grid; place-items: center; min-height: 360px; color: #8b98b8; }
+.nv-tip { position: absolute; z-index: 5; pointer-events: none; min-width: 150px; max-width: 260px; padding: 10px 12px; border-radius: 12px; font-size: 12px; color: #e8eefc;
+  background: rgba(8, 13, 28, .96); border: 1px solid rgba(34, 211, 238, .35); box-shadow: 0 14px 40px rgba(0, 0, 0, .6), 0 0 26px -6px rgba(34, 211, 238, .35); }
+.nv-tip-h { display: flex; align-items: center; gap: 8px; }
+.nv-tip-h i { flex: none; width: 9px; height: 9px; border-radius: 50%; box-shadow: 0 0 10px currentColor; }
+.nv-tip b { color: #fff; font-variant-numeric: tabular-nums; }
+.nv-tip-h b { font-size: 13.5px; }
+.nv-tip-s { color: #8b98b8; font-size: 11.5px; margin: 2px 0 4px; }
+.nv-tip-s::first-letter { text-transform: uppercase; }
+.nv-tip-r { display: flex; justify-content: space-between; gap: 16px; padding-top: 3px; white-space: nowrap; }
+.nv-tip-r span { color: #9fb0d6; }
+.nv-legend { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.nv-chip { all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; border-radius: 999px; font-size: 12.5px; color: #c9d6f5;
+  background: rgba(255, 255, 255, .04); border: 1px solid rgba(140, 180, 255, .14); transition: transform .25s, border-color .25s, background .25s, box-shadow .25s; }
+.nv-chip i { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--c); box-shadow: 0 0 10px var(--c); }
+.nv-chip b { color: #fff; font-variant-numeric: tabular-nums; }
+button.nv-chip:hover { transform: translateY(-2px); border-color: var(--c); box-shadow: 0 10px 24px -12px var(--c); }
+button.nv-chip:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+.nv-chip[aria-pressed="true"] { border-color: var(--c); background: color-mix(in srgb, var(--c) 18%, transparent); box-shadow: 0 0 24px -8px var(--c); }
+.nv-chip.nv-static { cursor: default; opacity: .8; }
+
+/* ===== Mapa de calor ===== */
+.nv-heat { position: relative; min-height: 150px; }
+.nv-heat-scroll { overflow-x: auto; padding-bottom: 6px; }
+.nv-heat svg { display: block; overflow: visible; }
+.nv-heat text { font-size: 10px; fill: #8b98b8; text-transform: capitalize; }
+.nv-heat rect.d { transform-box: fill-box; transform-origin: center; transition: transform .15s; }
+.nv-heat rect.d:hover { transform: scale(1.4); stroke: #fff; stroke-width: 1px; }
+.nv-heat rect.fut { fill: transparent; stroke: rgba(140, 180, 255, .09); stroke-width: 1px; }
+.nv-heat-leg { display: flex; align-items: center; justify-content: flex-end; gap: 5px; margin-top: 8px; font-size: 11px; color: #8b98b8; }
+.nv-heat-leg i { width: 11px; height: 11px; border-radius: 3px; background: var(--c); }
+.nv-fail { display: grid; place-items: center; min-height: inherit; color: #8b98b8; font-size: 12px; }
+@media (prefers-reduced-motion: no-preference) {
+  .nv-heat svg.nv-anim rect.d { animation: nv-pop .55s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i) * 16ms + 150ms); }
+  @keyframes nv-pop { from { opacity: 0; transform: scale(.1); } }
+}

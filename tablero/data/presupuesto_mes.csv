@@ -1,0 +1,12 @@
+tipo,bolsa,monto,categorias
+Ingreso,Sueldo,3000000,
+Cuota,Crédito,850000,
+Cuota,Préstamo familiar,200000,
+Presupuesto,Mercado,600000,Mercado
+Presupuesto,Ocio,250000,Restaurantes y comida|Domicilios
+Presupuesto,Gasolina,200000,Gasolina
+Presupuesto,Streaming,60000,Streaming y apps
+Presupuesto,Celular,45000,Celular
+Presupuesto,Seguro,35000,Seguros
+Meta,Ahorro del mes,300000,
+Excluir,No cuenta en el presupuesto,0,Transporte y viajes

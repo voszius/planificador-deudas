@@ -1,0 +1,6 @@
+producto,banco,saldo,pago_minimo,fecha_limite,tasa_ea,estado,notas
+Crédito libre inversión *1111,Banco A,18500000,850000,2027-01-02,24.5,Cuota al día,
+Tarjeta Visa *2222,Banco A,3200000,380000,2026-12-17,28.3,Pagar total antes del corte,
+Tarjeta Mastercard *3333,Banco B,650000,120000,2026-12-12,27.9,Mínimo pendiente,
+Préstamo familiar (mamá),Familia,2400000,200000,2027-01-07,,Cuota mensual,
+Tarjeta Oro *4444,Banco C,0,0,,,Pagada,

@@ -1,0 +1,307 @@
+id,fecha,tarjeta,comercio,categoria,valor,n_cuotas
+1,2026-01-01,Visa Banco A,App de domicilios,Domicilios,22500.0,3
+2,2026-01-03,Visa Banco A,Tienda online,Compras online,57500.0,1
+3,2026-01-04,Mastercard Banco B,Supermercado La Canasta,Mercado,48300.0,6
+269,2026-01-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+270,2026-01-05,Visa Banco A,INTERESES CORRIENTES,Intereses,65600.0,1
+4,2026-01-07,Mastercard Banco B,Aerolínea Nacional,Transporte y viajes,162400.0,1
+5,2026-01-07,Visa Banco A,App de domicilios,Domicilios,30100.0,1
+6,2026-01-08,Visa Banco A,Estación de Servicio Central,Gasolina,24100.0,6
+7,2026-01-08,Visa Banco A,Estación de Servicio Central,Gasolina,41900.0,1
+8,2026-01-09,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,45600.0,1
+9,2026-01-09,Mastercard Banco B,Plataforma de video,Streaming y apps,25300.0,1
+10,2026-01-13,Mastercard Banco B,Plataforma de video,Streaming y apps,33800.0,1
+11,2026-01-13,Visa Banco A,Supermercado La Canasta,Mercado,111700.0,1
+12,2026-01-14,Mastercard Banco B,Plataforma de video,Streaming y apps,17900.0,1
+13,2026-01-15,Mastercard Banco B,App de domicilios,Domicilios,31900.0,1
+14,2026-01-15,Mastercard Banco B,Tienda online,Compras online,63800.0,1
+15,2026-01-16,Visa Banco A,Droguería Salud,Salud y farmacia,14200.0,1
+16,2026-01-17,Mastercard Banco B,Centro Comercial Plaza,Ropa y centros comerciales,160300.0,1
+17,2026-01-17,Mastercard Banco B,Plataforma de video,Streaming y apps,20900.0,1
+18,2026-01-18,Mastercard Banco B,App de domicilios,Domicilios,24500.0,1
+19,2026-01-19,Mastercard Banco B,App de domicilios,Domicilios,22800.0,1
+20,2026-01-20,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,53900.0,1
+271,2026-01-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-891000.0,1
+21,2026-01-21,Visa Banco A,App de domicilios,Domicilios,25300.0,1
+22,2026-01-26,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,27700.0,1
+23,2026-01-27,Mastercard Banco B,Tienda online,Compras online,240600.0,3
+24,2026-01-28,Visa Banco A,Droguería Salud,Salud y farmacia,42000.0,3
+25,2026-01-28,Mastercard Banco B,Plataforma de video,Streaming y apps,19400.0,1
+26,2026-02-02,Visa Banco A,Estación de Servicio Central,Gasolina,24100.0,6
+27,2026-02-04,Visa Banco A,Estación de Servicio Central,Gasolina,22800.0,1
+28,2026-02-04,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,58000.0,6
+29,2026-02-05,Mastercard Banco B,Supermercado La Canasta,Mercado,179000.0,1
+272,2026-02-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+273,2026-02-05,Visa Banco A,INTERESES CORRIENTES,Intereses,89900.0,1
+30,2026-02-06,Visa Banco A,Supermercado La Canasta,Mercado,54300.0,1
+31,2026-02-07,Visa Banco A,Droguería Salud,Salud y farmacia,46100.0,1
+32,2026-02-08,Visa Banco A,Droguería Salud,Salud y farmacia,63100.0,1
+33,2026-02-08,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,38300.0,1
+34,2026-02-09,Mastercard Banco B,Tienda online,Compras online,177300.0,6
+35,2026-02-12,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,38300.0,1
+36,2026-02-15,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,35100.0,1
+37,2026-02-16,Visa Banco A,Supermercado La Canasta,Mercado,105800.0,1
+38,2026-02-18,Visa Banco A,Tienda online,Compras online,145900.0,1
+274,2026-02-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-651000.0,1
+39,2026-02-21,Visa Banco A,App de domicilios,Domicilios,36700.0,1
+40,2026-02-22,Visa Banco A,Estación de Servicio Central,Gasolina,52000.0,1
+41,2026-02-23,Visa Banco A,Supermercado La Canasta,Mercado,63800.0,1
+42,2026-02-26,Mastercard Banco B,Estación de Servicio Central,Gasolina,46300.0,1
+43,2026-02-26,Visa Banco A,Tienda online,Compras online,54300.0,1
+44,2026-02-27,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,59400.0,1
+45,2026-02-27,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,26300.0,1
+46,2026-02-28,Mastercard Banco B,Tienda online,Compras online,101900.0,1
+47,2026-02-28,Mastercard Banco B,Supermercado La Canasta,Mercado,165700.0,6
+48,2026-03-01,Visa Banco A,Tienda online,Compras online,156400.0,3
+49,2026-03-01,Mastercard Banco B,App de domicilios,Domicilios,47200.0,6
+275,2026-03-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+276,2026-03-05,Visa Banco A,INTERESES CORRIENTES,Intereses,111800.0,1
+50,2026-03-06,Visa Banco A,Supermercado La Canasta,Mercado,85600.0,3
+51,2026-03-07,Visa Banco A,App de domicilios,Domicilios,50900.0,1
+52,2026-03-07,Visa Banco A,Estación de Servicio Central,Gasolina,50900.0,3
+53,2026-03-08,Visa Banco A,App de domicilios,Domicilios,35500.0,6
+54,2026-03-09,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,35400.0,3
+55,2026-03-09,Visa Banco A,Tienda online,Compras online,189800.0,1
+56,2026-03-10,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,21200.0,1
+57,2026-03-10,Visa Banco A,Estación de Servicio Central,Gasolina,46800.0,1
+58,2026-03-13,Visa Banco A,App de domicilios,Domicilios,52900.0,1
+305,2026-03-14,Visa Banco A,AVANCE EN EFECTIVO,Avance,800000,12
+59,2026-03-15,Visa Banco A,Plataforma de video,Streaming y apps,34200.0,1
+60,2026-03-16,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,22300.0,1
+61,2026-03-17,Visa Banco A,Plataforma de video,Streaming y apps,25200.0,1
+62,2026-03-17,Mastercard Banco B,Supermercado La Canasta,Mercado,117600.0,1
+63,2026-03-19,Mastercard Banco B,Tienda online,Compras online,152500.0,1
+277,2026-03-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-692000.0,1
+64,2026-03-24,Visa Banco A,App de domicilios,Domicilios,29500.0,1
+65,2026-03-25,Mastercard Banco B,Droguería Salud,Salud y farmacia,38400.0,3
+66,2026-03-26,Mastercard Banco B,Droguería Salud,Salud y farmacia,16300.0,1
+67,2026-03-26,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,55300.0,1
+68,2026-03-29,Visa Banco A,App de domicilios,Domicilios,22300.0,1
+69,2026-03-30,Mastercard Banco B,Tienda online,Compras online,235300.0,1
+70,2026-03-31,Visa Banco A,Tienda online,Compras online,237600.0,1
+71,2026-03-31,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,57000.0,1
+72,2026-04-01,Mastercard Banco B,Estación de Servicio Central,Gasolina,40000.0,1
+73,2026-04-01,Visa Banco A,App de domicilios,Domicilios,54800.0,1
+74,2026-04-04,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,26100.0,1
+75,2026-04-04,Mastercard Banco B,App de domicilios,Domicilios,43000.0,3
+76,2026-04-05,Visa Banco A,Tienda online,Compras online,246500.0,1
+278,2026-04-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+279,2026-04-05,Visa Banco A,INTERESES CORRIENTES,Intereses,64300.0,1
+77,2026-04-08,Visa Banco A,Supermercado La Canasta,Mercado,42000.0,1
+78,2026-04-09,Mastercard Banco B,Supermercado La Canasta,Mercado,161900.0,1
+79,2026-04-10,Visa Banco A,Estación de Servicio Central,Gasolina,38400.0,1
+80,2026-04-10,Mastercard Banco B,Supermercado La Canasta,Mercado,91000.0,1
+81,2026-04-11,Mastercard Banco B,Supermercado La Canasta,Mercado,70500.0,1
+82,2026-04-11,Visa Banco A,Plataforma de video,Streaming y apps,27900.0,3
+83,2026-04-14,Mastercard Banco B,Supermercado La Canasta,Mercado,154400.0,1
+84,2026-04-14,Mastercard Banco B,Supermercado La Canasta,Mercado,43100.0,1
+85,2026-04-17,Mastercard Banco B,Estación de Servicio Central,Gasolina,50600.0,1
+86,2026-04-17,Visa Banco A,Droguería Salud,Salud y farmacia,13100.0,3
+87,2026-04-18,Visa Banco A,App de domicilios,Domicilios,51800.0,3
+88,2026-04-19,Visa Banco A,App de domicilios,Domicilios,48900.0,6
+89,2026-04-19,Visa Banco A,Droguería Salud,Salud y farmacia,16000.0,1
+280,2026-04-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-831000.0,1
+90,2026-04-21,Mastercard Banco B,App de domicilios,Domicilios,39500.0,1
+91,2026-04-22,Mastercard Banco B,Plataforma de video,Streaming y apps,17100.0,1
+92,2026-04-22,Visa Banco A,Tienda online,Compras online,181900.0,1
+93,2026-04-23,Mastercard Banco B,Supermercado La Canasta,Mercado,72900.0,1
+94,2026-04-25,Visa Banco A,Plataforma de video,Streaming y apps,28000.0,1
+95,2026-04-27,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,42000.0,1
+96,2026-04-27,Mastercard Banco B,Droguería Salud,Salud y farmacia,53500.0,1
+97,2026-04-29,Visa Banco A,Estación de Servicio Central,Gasolina,47700.0,1
+98,2026-04-30,Mastercard Banco B,Estación de Servicio Central,Gasolina,38600.0,1
+99,2026-05-01,Mastercard Banco B,Supermercado La Canasta,Mercado,42500.0,1
+100,2026-05-01,Mastercard Banco B,Tienda online,Compras online,248800.0,1
+101,2026-05-05,Mastercard Banco B,Droguería Salud,Salud y farmacia,76700.0,1
+102,2026-05-05,Mastercard Banco B,Droguería Salud,Salud y farmacia,72100.0,1
+281,2026-05-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+282,2026-05-05,Visa Banco A,INTERESES CORRIENTES,Intereses,46800.0,1
+103,2026-05-07,Mastercard Banco B,Plataforma de video,Streaming y apps,17600.0,1
+104,2026-05-08,Mastercard Banco B,Plataforma de video,Streaming y apps,33700.0,1
+105,2026-05-09,Mastercard Banco B,Supermercado La Canasta,Mercado,40200.0,1
+106,2026-05-10,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,55600.0,1
+107,2026-05-11,Mastercard Banco B,Plataforma de video,Streaming y apps,40000.0,6
+108,2026-05-13,Visa Banco A,Tienda online,Compras online,106100.0,1
+109,2026-05-14,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,58700.0,1
+110,2026-05-15,Mastercard Banco B,App de domicilios,Domicilios,47500.0,1
+111,2026-05-15,Mastercard Banco B,App de domicilios,Domicilios,52000.0,3
+112,2026-05-16,Visa Banco A,Supermercado La Canasta,Mercado,170700.0,1
+113,2026-05-16,Visa Banco A,App de domicilios,Domicilios,42600.0,1
+114,2026-05-17,Visa Banco A,Tienda online,Compras online,84200.0,1
+115,2026-05-18,Mastercard Banco B,Estación de Servicio Central,Gasolina,36200.0,1
+116,2026-05-19,Mastercard Banco B,Droguería Salud,Salud y farmacia,18400.0,1
+283,2026-05-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-939000.0,1
+117,2026-05-22,Visa Banco A,Centro Comercial Plaza,Ropa y centros comerciales,123400.0,1
+118,2026-05-22,Mastercard Banco B,Centro Comercial Plaza,Ropa y centros comerciales,79500.0,1
+119,2026-05-26,Visa Banco A,Estación de Servicio Central,Gasolina,34700.0,6
+120,2026-05-29,Visa Banco A,Droguería Salud,Salud y farmacia,36400.0,1
+121,2026-05-31,Visa Banco A,Estación de Servicio Central,Gasolina,47500.0,3
+122,2026-06-03,Mastercard Banco B,Plataforma de video,Streaming y apps,31900.0,1
+123,2026-06-04,Visa Banco A,App de domicilios,Domicilios,24500.0,1
+124,2026-06-05,Visa Banco A,Centro Comercial Plaza,Ropa y centros comerciales,70200.0,3
+284,2026-06-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+285,2026-06-05,Visa Banco A,INTERESES CORRIENTES,Intereses,66000.0,1
+125,2026-06-06,Visa Banco A,Plataforma de video,Streaming y apps,22100.0,1
+126,2026-06-07,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,18800.0,1
+127,2026-06-07,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,40600.0,1
+128,2026-06-08,Mastercard Banco B,Tienda online,Compras online,189700.0,1
+129,2026-06-11,Visa Banco A,Tienda online,Compras online,127600.0,1
+130,2026-06-12,Mastercard Banco B,Tienda online,Compras online,249300.0,1
+131,2026-06-12,Mastercard Banco B,Plataforma de video,Streaming y apps,29100.0,3
+132,2026-06-15,Visa Banco A,Estación de Servicio Central,Gasolina,20900.0,1
+133,2026-06-16,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,56600.0,1
+134,2026-06-17,Mastercard Banco B,Estación de Servicio Central,Gasolina,34500.0,1
+135,2026-06-20,Visa Banco A,Tienda online,Compras online,91000.0,1
+286,2026-06-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-1166000.0,1
+136,2026-06-21,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,35900.0,1
+137,2026-06-22,Mastercard Banco B,Tienda online,Compras online,172000.0,1
+138,2026-06-23,Visa Banco A,Droguería Salud,Salud y farmacia,76400.0,1
+139,2026-06-24,Visa Banco A,Supermercado La Canasta,Mercado,98200.0,1
+140,2026-06-26,Mastercard Banco B,Droguería Salud,Salud y farmacia,61300.0,1
+141,2026-06-28,Mastercard Banco B,Droguería Salud,Salud y farmacia,12200.0,1
+142,2026-06-29,Visa Banco A,Centro Comercial Plaza,Ropa y centros comerciales,75300.0,1
+143,2026-06-30,Visa Banco A,Plataforma de video,Streaming y apps,29900.0,1
+144,2026-07-01,Mastercard Banco B,App de domicilios,Domicilios,48800.0,1
+145,2026-07-04,Mastercard Banco B,Tienda online,Compras online,88600.0,1
+146,2026-07-05,Visa Banco A,Plataforma de video,Streaming y apps,35700.0,1
+287,2026-07-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+288,2026-07-05,Visa Banco A,INTERESES CORRIENTES,Intereses,82500.0,1
+147,2026-07-07,Visa Banco A,Supermercado La Canasta,Mercado,76000.0,1
+148,2026-07-08,Mastercard Banco B,Estación de Servicio Central,Gasolina,58300.0,6
+149,2026-07-08,Mastercard Banco B,Droguería Salud,Salud y farmacia,74700.0,1
+150,2026-07-10,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,52200.0,1
+151,2026-07-10,Mastercard Banco B,Plataforma de video,Streaming y apps,35200.0,1
+152,2026-07-11,Visa Banco A,Plataforma de video,Streaming y apps,17200.0,1
+153,2026-07-13,Mastercard Banco B,App de domicilios,Domicilios,36100.0,6
+154,2026-07-13,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,48900.0,1
+155,2026-07-14,Mastercard Banco B,Supermercado La Canasta,Mercado,117400.0,1
+156,2026-07-16,Mastercard Banco B,Supermercado La Canasta,Mercado,127400.0,1
+157,2026-07-18,Mastercard Banco B,Droguería Salud,Salud y farmacia,22100.0,1
+158,2026-07-19,Visa Banco A,Droguería Salud,Salud y farmacia,62400.0,1
+159,2026-07-20,Mastercard Banco B,Tienda online,Compras online,124600.0,1
+289,2026-07-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-807000.0,1
+160,2026-07-22,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,21900.0,6
+161,2026-07-24,Visa Banco A,Estación de Servicio Central,Gasolina,40300.0,1
+162,2026-07-26,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,36400.0,1
+163,2026-07-27,Mastercard Banco B,Supermercado La Canasta,Mercado,72600.0,1
+164,2026-07-29,Visa Banco A,Aerolínea Nacional,Transporte y viajes,382500.0,1
+165,2026-07-29,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,42100.0,1
+166,2026-07-31,Visa Banco A,Estación de Servicio Central,Gasolina,21500.0,1
+167,2026-07-31,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,16700.0,1
+168,2026-08-02,Visa Banco A,Estación de Servicio Central,Gasolina,44800.0,1
+169,2026-08-05,Mastercard Banco B,Supermercado La Canasta,Mercado,54200.0,1
+290,2026-08-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+291,2026-08-05,Visa Banco A,INTERESES CORRIENTES,Intereses,86600.0,1
+170,2026-08-06,Visa Banco A,Tienda online,Compras online,180600.0,1
+171,2026-08-06,Mastercard Banco B,Plataforma de video,Streaming y apps,32400.0,1
+172,2026-08-08,Mastercard Banco B,Estación de Servicio Central,Gasolina,36700.0,1
+173,2026-08-10,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,34500.0,1
+174,2026-08-11,Mastercard Banco B,Supermercado La Canasta,Mercado,120900.0,1
+175,2026-08-12,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,17300.0,1
+176,2026-08-13,Mastercard Banco B,Tienda online,Compras online,197400.0,1
+177,2026-08-15,Visa Banco A,Tienda online,Compras online,235100.0,1
+178,2026-08-16,Visa Banco A,App de domicilios,Domicilios,30600.0,1
+179,2026-08-17,Mastercard Banco B,Tienda online,Compras online,67300.0,6
+180,2026-08-20,Visa Banco A,App de domicilios,Domicilios,49000.0,1
+181,2026-08-20,Mastercard Banco B,Supermercado La Canasta,Mercado,171400.0,1
+292,2026-08-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-994000.0,1
+182,2026-08-21,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,58700.0,1
+306,2026-08-22,Mastercard Banco B,Compra para un amigo,Favor (te lo devuelven),250000,1
+183,2026-08-23,Visa Banco A,Droguería Salud,Salud y farmacia,56800.0,1
+184,2026-08-23,Mastercard Banco B,Tienda online,Compras online,160000.0,1
+185,2026-08-24,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,32500.0,1
+186,2026-08-25,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,15200.0,1
+187,2026-08-26,Mastercard Banco B,App de domicilios,Domicilios,49300.0,1
+188,2026-08-27,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,34400.0,1
+189,2026-08-28,Visa Banco A,Droguería Salud,Salud y farmacia,12800.0,1
+190,2026-08-30,Visa Banco A,Tienda online,Compras online,60900.0,3
+191,2026-08-31,Visa Banco A,App de domicilios,Domicilios,20900.0,1
+192,2026-09-01,Visa Banco A,App de domicilios,Domicilios,26800.0,1
+193,2026-09-01,Visa Banco A,App de domicilios,Domicilios,44000.0,1
+194,2026-09-03,Visa Banco A,Estación de Servicio Central,Gasolina,33000.0,6
+195,2026-09-04,Visa Banco A,Centro Comercial Plaza,Ropa y centros comerciales,95600.0,1
+293,2026-09-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+294,2026-09-05,Visa Banco A,INTERESES CORRIENTES,Intereses,56800.0,1
+196,2026-09-06,Visa Banco A,Tienda online,Compras online,113800.0,1
+197,2026-09-06,Visa Banco A,Plataforma de video,Streaming y apps,31600.0,1
+198,2026-09-07,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,20200.0,3
+199,2026-09-09,Visa Banco A,Centro Comercial Plaza,Ropa y centros comerciales,95300.0,3
+200,2026-09-10,Mastercard Banco B,Estación de Servicio Central,Gasolina,35000.0,1
+201,2026-09-11,Visa Banco A,Estación de Servicio Central,Gasolina,37700.0,1
+202,2026-09-11,Mastercard Banco B,Supermercado La Canasta,Mercado,154800.0,1
+203,2026-09-12,Mastercard Banco B,App de domicilios,Domicilios,45700.0,1
+204,2026-09-15,Mastercard Banco B,Plataforma de video,Streaming y apps,28800.0,1
+205,2026-09-17,Visa Banco A,Droguería Salud,Salud y farmacia,11600.0,1
+206,2026-09-18,Mastercard Banco B,Supermercado La Canasta,Mercado,114800.0,1
+207,2026-09-18,Visa Banco A,Tienda online,Compras online,90800.0,6
+208,2026-09-19,Visa Banco A,Supermercado La Canasta,Mercado,139000.0,1
+295,2026-09-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-643000.0,1
+209,2026-09-23,Visa Banco A,Estación de Servicio Central,Gasolina,22200.0,3
+210,2026-09-24,Mastercard Banco B,Tienda online,Compras online,170400.0,3
+211,2026-09-25,Visa Banco A,Supermercado La Canasta,Mercado,48600.0,1
+212,2026-09-26,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,56000.0,1
+213,2026-09-28,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,33600.0,3
+214,2026-09-28,Mastercard Banco B,Tienda online,Compras online,212700.0,1
+215,2026-09-29,Visa Banco A,Estación de Servicio Central,Gasolina,59800.0,1
+216,2026-09-29,Mastercard Banco B,Supermercado La Canasta,Mercado,158200.0,1
+217,2026-10-01,Mastercard Banco B,Supermercado La Canasta,Mercado,72500.0,1
+218,2026-10-03,Mastercard Banco B,Droguería Salud,Salud y farmacia,59800.0,1
+219,2026-10-04,Mastercard Banco B,Droguería Salud,Salud y farmacia,30700.0,1
+220,2026-10-04,Visa Banco A,Tienda online,Compras online,84000.0,1
+296,2026-10-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+297,2026-10-05,Visa Banco A,INTERESES CORRIENTES,Intereses,63400.0,1
+221,2026-10-07,Mastercard Banco B,Plataforma de video,Streaming y apps,30800.0,1
+222,2026-10-08,Visa Banco A,App de domicilios,Domicilios,50000.0,1
+223,2026-10-08,Mastercard Banco B,Plataforma de video,Streaming y apps,35200.0,1
+224,2026-10-09,Visa Banco A,Tienda online,Compras online,78900.0,1
+225,2026-10-09,Visa Banco A,Tienda online,Compras online,119000.0,1
+226,2026-10-18,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,54600.0,1
+227,2026-10-18,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,20000.0,1
+228,2026-10-20,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,50600.0,1
+298,2026-10-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-965000.0,1
+229,2026-10-21,Mastercard Banco B,Plataforma de video,Streaming y apps,17500.0,1
+230,2026-10-22,Mastercard Banco B,App de domicilios,Domicilios,51900.0,6
+231,2026-10-23,Visa Banco A,Estación de Servicio Central,Gasolina,51600.0,1
+232,2026-10-23,Visa Banco A,App de domicilios,Domicilios,32100.0,1
+233,2026-10-24,Visa Banco A,Droguería Salud,Salud y farmacia,50200.0,1
+234,2026-10-24,Visa Banco A,Supermercado La Canasta,Mercado,80400.0,1
+235,2026-10-26,Visa Banco A,Plataforma de video,Streaming y apps,39200.0,6
+236,2026-10-27,Mastercard Banco B,Clínica Veterinaria Patitas,Veterinario,64700.0,1
+237,2026-10-28,Visa Banco A,Droguería Salud,Salud y farmacia,44900.0,1
+238,2026-10-30,Visa Banco A,Droguería Salud,Salud y farmacia,54000.0,1
+239,2026-11-01,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,55000.0,1
+240,2026-11-02,Mastercard Banco B,Estación de Servicio Central,Gasolina,56000.0,3
+241,2026-11-04,Mastercard Banco B,Plataforma de video,Streaming y apps,19900.0,6
+242,2026-11-05,Mastercard Banco B,Estación de Servicio Central,Gasolina,40900.0,1
+243,2026-11-05,Mastercard Banco B,Droguería Salud,Salud y farmacia,21900.0,1
+299,2026-11-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+300,2026-11-05,Visa Banco A,INTERESES CORRIENTES,Intereses,86300.0,1
+244,2026-11-06,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,35800.0,1
+245,2026-11-07,Visa Banco A,Estación de Servicio Central,Gasolina,48900.0,1
+246,2026-11-07,Mastercard Banco B,Tienda online,Compras online,82200.0,1
+247,2026-11-09,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,58300.0,1
+248,2026-11-11,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,48000.0,1
+249,2026-11-12,Visa Banco A,Droguería Salud,Salud y farmacia,29700.0,1
+250,2026-11-13,Mastercard Banco B,Plataforma de video,Streaming y apps,32900.0,3
+251,2026-11-14,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,42200.0,1
+252,2026-11-17,Mastercard Banco B,Tienda online,Compras online,219200.0,6
+301,2026-11-20,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-1113000.0,1
+253,2026-11-21,Visa Banco A,Estación de Servicio Central,Gasolina,55800.0,1
+254,2026-11-22,Visa Banco A,Droguería Salud,Salud y farmacia,27500.0,1
+255,2026-11-23,Mastercard Banco B,Tienda online,Compras online,153700.0,1
+256,2026-11-24,Mastercard Banco B,Plataforma de video,Streaming y apps,37900.0,1
+257,2026-11-26,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,38400.0,1
+258,2026-11-27,Mastercard Banco B,Restaurante El Fogón,Restaurantes y comida,38000.0,1
+259,2026-11-27,Mastercard Banco B,Plataforma de video,Streaming y apps,21800.0,1
+260,2026-11-28,Mastercard Banco B,Supermercado La Canasta,Mercado,129300.0,1
+261,2026-11-29,Visa Banco A,Supermercado La Canasta,Mercado,50500.0,1
+262,2026-11-30,Visa Banco A,Supermercado La Canasta,Mercado,82500.0,1
+263,2026-12-01,Mastercard Banco B,App de domicilios,Domicilios,27400.0,1
+264,2026-12-01,Visa Banco A,Restaurante El Fogón,Restaurantes y comida,36100.0,3
+265,2026-12-04,Mastercard Banco B,App de domicilios,Domicilios,36400.0,1
+266,2026-12-05,Mastercard Banco B,App de domicilios,Domicilios,32400.0,1
+267,2026-12-05,Mastercard Banco B,Plataforma de video,Streaming y apps,39600.0,1
+302,2026-12-05,Visa Banco A,CUOTA DE MANEJO,Cuota de manejo,42000,1
+303,2026-12-05,Visa Banco A,INTERESES CORRIENTES,Intereses,54900.0,1
+304,2026-12-05,Visa Banco A,PAGO RECIBIDO,Pago a la tarjeta,-871000.0,1
+268,2026-12-06,Mastercard Banco B,Droguería Salud,Salud y farmacia,35100.0,1

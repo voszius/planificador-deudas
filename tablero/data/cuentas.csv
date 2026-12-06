@@ -1,0 +1,145 @@
+fecha,valor,categoria,detalle
+2026-01-02,-850000,Pago de crédito,
+2026-01-03,-56100.0,Compras con débito,Gasolina
+2026-01-07,-46200.0,Compras con débito,Restaurantes y comida
+2026-01-08,-45000,Celular,
+2026-01-10,-200000,Retiros,
+2026-01-12,-35000,Seguros,
+2026-01-13,-26700.0,Compras con débito,Gasolina
+2026-01-15,1500000,Nómina,
+2026-01-18,-53600.0,Compras con débito,Gasolina
+2026-01-20,-900000,Pago a tarjetas,
+2026-01-23,-59100.0,Compras con débito,Gasolina
+2026-01-26,-69200.0,Compras con débito,Mercado
+2026-01-30,1500000,Nómina,
+2026-02-02,-850000,Pago de crédito,
+2026-02-05,-39700.0,Compras con débito,Gasolina
+2026-02-08,-106300.0,Compras con débito,Mercado
+2026-02-08,-45000,Celular,
+2026-02-10,-200000,Retiros,
+2026-02-12,-35000,Seguros,
+2026-02-15,-55300.0,Compras con débito,Gasolina
+2026-02-15,1500000,Nómina,
+2026-02-17,-143900.0,Compras con débito,Mercado
+2026-02-18,-107800.0,Compras con débito,Mercado
+2026-02-18,-77000.0,Compras con débito,Mercado
+2026-02-20,-900000,Pago a tarjetas,
+2026-02-28,1500000,Nómina,
+2026-03-02,-850000,Pago de crédito,
+2026-03-08,-45000,Celular,
+2026-03-10,-200000,Retiros,
+2026-03-12,-35000,Seguros,
+2026-03-14,-23000.0,Compras con débito,Gasolina
+2026-03-15,1500000,Nómina,
+2026-03-16,-115500.0,Compras con débito,Mercado
+2026-03-19,-44900.0,Compras con débito,Restaurantes y comida
+2026-03-20,-900000,Pago a tarjetas,
+2026-03-27,-36100.0,Compras con débito,Restaurantes y comida
+2026-03-27,-31900.0,Compras con débito,Restaurantes y comida
+2026-03-28,-20300.0,Compras con débito,Gasolina
+2026-03-30,1500000,Nómina,
+2026-04-01,-125400.0,Compras con débito,Mercado
+2026-04-02,-850000,Pago de crédito,
+2026-04-08,-45000,Celular,
+2026-04-10,-200000,Retiros,
+2026-04-11,-111500.0,Compras con débito,Mercado
+2026-04-12,-35000,Seguros,
+2026-04-15,1500000,Nómina,
+2026-04-16,-44700.0,Compras con débito,Mercado
+2026-04-20,-900000,Pago a tarjetas,
+2026-04-21,-43600.0,Compras con débito,Restaurantes y comida
+2026-04-22,-57300.0,Compras con débito,Gasolina
+2026-04-23,-43100.0,Compras con débito,Restaurantes y comida
+2026-04-30,1500000,Nómina,
+2026-05-02,-850000,Pago de crédito,
+2026-05-07,-34600.0,Compras con débito,Restaurantes y comida
+2026-05-08,-45000,Celular,
+2026-05-10,-200000,Retiros,
+2026-05-11,-160600.0,Compras con débito,Mercado
+2026-05-12,-36400.0,Compras con débito,Restaurantes y comida
+2026-05-12,-35000,Seguros,
+2026-05-14,-39900.0,Compras con débito,Restaurantes y comida
+2026-05-15,1500000,Nómina,
+2026-05-17,-50800.0,Compras con débito,Gasolina
+2026-05-20,-900000,Pago a tarjetas,
+2026-05-27,-28200.0,Compras con débito,Restaurantes y comida
+2026-05-30,1500000,Nómina,
+2026-06-02,-850000,Pago de crédito,
+2026-06-08,-45000,Celular,
+2026-06-10,-200000,Retiros,
+2026-06-11,-32000.0,Compras con débito,Gasolina
+2026-06-12,-131600.0,Compras con débito,Mercado
+2026-06-12,-35000,Seguros,
+2026-06-15,1500000,Nómina,
+2026-06-17,-54300.0,Compras con débito,Restaurantes y comida
+2026-06-19,-23500.0,Compras con débito,Gasolina
+2026-06-20,-900000,Pago a tarjetas,
+2026-06-26,-86300.0,Compras con débito,Mercado
+2026-06-27,-33200.0,Compras con débito,Restaurantes y comida
+2026-06-30,1500000,Nómina,
+2026-07-02,-850000,Pago de crédito,
+2026-07-02,-155100.0,Compras con débito,Mercado
+2026-07-02,-56400.0,Compras con débito,Gasolina
+2026-07-02,-47500.0,Compras con débito,Restaurantes y comida
+2026-07-08,-45000,Celular,
+2026-07-10,-200000,Retiros,
+2026-07-12,-35000,Seguros,
+2026-07-13,-43000.0,Compras con débito,Gasolina
+2026-07-13,-19900.0,Compras con débito,Restaurantes y comida
+2026-07-15,1500000,Nómina,
+2026-07-16,-50600.0,Compras con débito,Gasolina
+2026-07-20,-900000,Pago a tarjetas,
+2026-07-30,1500000,Nómina,
+2026-08-02,-850000,Pago de crédito,
+2026-08-02,-45300.0,Compras con débito,Gasolina
+2026-08-06,-99000.0,Compras con débito,Mercado
+2026-08-08,-45000,Celular,
+2026-08-10,-200000,Retiros,
+2026-08-12,-35000,Seguros,
+2026-08-15,1500000,Nómina,
+2026-08-20,-900000,Pago a tarjetas,
+2026-08-20,-42800.0,Compras con débito,Restaurantes y comida
+2026-08-20,-23300.0,Compras con débito,Gasolina
+2026-08-21,-54200.0,Compras con débito,Mercado
+2026-08-21,-47900.0,Compras con débito,Gasolina
+2026-08-30,1500000,Nómina,
+2026-09-02,-850000,Pago de crédito,
+2026-09-04,-20500.0,Compras con débito,Gasolina
+2026-09-08,-45000,Celular,
+2026-09-10,-200000,Retiros,
+2026-09-10,-99000.0,Compras con débito,Mercado
+2026-09-11,-100300.0,Compras con débito,Mercado
+2026-09-12,-35000,Seguros,
+2026-09-15,1500000,Nómina,
+2026-09-18,-30300.0,Compras con débito,Gasolina
+2026-09-20,-900000,Pago a tarjetas,
+2026-09-21,-57400.0,Compras con débito,Gasolina
+2026-09-28,-150100.0,Compras con débito,Mercado
+2026-09-30,1500000,Nómina,
+2026-10-02,-850000,Pago de crédito,
+2026-10-02,-148300.0,Compras con débito,Mercado
+2026-10-02,-40500.0,Compras con débito,Restaurantes y comida
+2026-10-08,-45000,Celular,
+2026-10-10,-200000,Retiros,
+2026-10-12,-35000,Seguros,
+2026-10-13,-18000.0,Compras con débito,Restaurantes y comida
+2026-10-14,-47800.0,Compras con débito,Gasolina
+2026-10-15,1500000,Nómina,
+2026-10-20,-900000,Pago a tarjetas,
+2026-10-22,-106600.0,Compras con débito,Mercado
+2026-10-22,-41700.0,Compras con débito,Restaurantes y comida
+2026-10-30,1500000,Nómina,
+2026-11-01,-135700.0,Compras con débito,Mercado
+2026-11-02,-850000,Pago de crédito,
+2026-11-04,-106100.0,Compras con débito,Mercado
+2026-11-04,-70600.0,Compras con débito,Mercado
+2026-11-05,-20600.0,Compras con débito,Gasolina
+2026-11-08,-45000,Celular,
+2026-11-10,-200000,Retiros,
+2026-11-12,-35000,Seguros,
+2026-11-14,-24100.0,Compras con débito,Gasolina
+2026-11-15,1500000,Nómina,
+2026-11-20,-900000,Pago a tarjetas,
+2026-11-21,-24600.0,Compras con débito,Restaurantes y comida
+2026-11-30,1500000,Nómina,
+2026-12-02,-850000,Pago de crédito,

@@ -1,0 +1,14 @@
+{
+  "name": "Planificador para salir de deudas",
+  "short_name": "Salir de deudas",
+  "description": "Planificador gratis para salir de deudas: Avalancha vs Bola de nieve. Tus datos se quedan en tu celular.",
+  "lang": "es-CO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
