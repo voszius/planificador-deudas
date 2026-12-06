@@ -1,5 +1,8 @@
 # Planificador para salir de deudas
 
+[![Captura](og.png)](https://voszius.github.io/planificador-deudas/)
+
+
 Planificador **gratis** para salir de deudas, hecho para Colombia (pesos COP, tasas mensuales o efectivas anuales).
 
 👉 **Úsalo aquí:** https://voszius.github.io/planificador-deudas/
